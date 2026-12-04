@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE-METHOD.md"><img src="https://img.shields.io/badge/method-CC--BY--4.0-373E3C" alt="method licence CC-BY-4.0"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/scaffold-AGPL--3.0-373E3C" alt="scaffold licence AGPL-3.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/scaffold-MIT-373E3C" alt="scaffold licence MIT"></a>
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/cite-CITATION.cff-D59A3A" alt="cite with CITATION.cff"></a>
   <a href="https://splitdomaincognition.org"><img src="https://img.shields.io/badge/follows-Split--Domain_Cognition-2E7D5B" alt="follows Split-Domain Cognition"></a>
 </p>
@@ -109,4 +109,4 @@ If you cite a model built on it, cite rai or RAM through their own `CITATION.cff
 
 ## Licence
 
-The method (`METHOD.md`, this README and the figures) is under the Creative Commons Attribution 4.0 International licence: see `LICENSE-METHOD.md`. The scaffold code is under the GNU Affero General Public License v3.0: see `LICENSE`. The files under `skill/context/` are copies of their sources and keep those sources' terms.
+The method (`METHOD.md`, this README and the figures) is under the Creative Commons Attribution 4.0 International licence: see `LICENSE-METHOD.md`. The scaffold code is under the MIT License: see `LICENSE`. The files under `skill/context/` are copies of their sources and keep those sources' terms.

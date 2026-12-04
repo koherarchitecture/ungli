@@ -6,4 +6,4 @@ You may share and adapt them for any purpose, provided you give appropriate cred
 
 **Credit as:** ungli: layers of NSMnum (Narrow Small Models [numerating]), by Prayas Abhinav, published by Koher (https://github.com/koherarchitecture/ungli).
 
-The scaffold code in `scaffold/` is licensed separately under the GNU Affero General Public License v3.0; see `LICENSE`.
+The scaffold code in `scaffold/` is licensed separately under the MIT License (from 4 December 2026; earlier copies were under AGPL-3.0); see `LICENSE`.
